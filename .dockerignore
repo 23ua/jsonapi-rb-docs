@@ -1,0 +1,6 @@
+.git
+.bundle
+.cache
+.sass-cache
+build
+log
