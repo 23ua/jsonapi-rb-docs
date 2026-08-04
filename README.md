@@ -30,3 +30,12 @@ bundle exec middleman
 ```
 
 The site will be available for preview at http://localhost:4567/.
+
+## Deployment
+
+Pushes to the `source` branch are built and deployed to GitHub Pages by the
+`Deploy GitHub Pages` workflow. The generated `build` directory is uploaded as
+a Pages artifact and is not committed to a deployment branch.
+
+The site is published at https://23ua.github.io/jsonapi-rb-docs/.
+The repository's Pages source must be set to `GitHub Actions` in its settings.

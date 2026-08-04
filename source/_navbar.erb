@@ -7,17 +7,17 @@
         <span class="icon-bar"></span>
         <span class="icon-bar"></span>
       </button>
-      <a class="navbar-brand" href="/">
+      <a class="navbar-brand" href="<%= url_for '/index.html', relative: true %>">
         <span>jsonapi-rb</span>
       </a>
     </div>
     <div class="navbar-collapse collapse" id="navbar-collapse">
       <ul class="nav navbar-nav navbar-right">
         <li>
-          <a href="/guides">Guides</a>
+          <%= link_to 'Guides', '/guides/index.html' %>
         </li>
         <li>
-          <a href="/contributors.html">Contributors</a>
+          <%= link_to 'Contributors', '/contributors.html' %>
         </li>
         <li>
           <a href="https://github.com/jsonapi-rb" target="_blank">Source Code</a>

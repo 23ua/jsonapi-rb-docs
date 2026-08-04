@@ -16,7 +16,7 @@ Some context can be forwarded to the serializable resources: the *exposures*,
 specified when calling the renderer, are available within the serializable
 resource as instance variables.
 
-- [Plain Ruby](/guides/getting_started/plain_ruby.html)
-- [Ruby on Rails](/guides/getting_started/rails.html)
-- [Hanami](/guides/getting_started/hanami.html)
-- [Sinatra](/guides/getting_started/sinatra.html)
+- [Plain Ruby](plain_ruby.html)
+- [Ruby on Rails](rails.html)
+- [Hanami](hanami.html)
+- [Sinatra](sinatra.html)

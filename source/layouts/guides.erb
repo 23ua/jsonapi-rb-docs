@@ -11,29 +11,29 @@
       <ul id="markdown-toc">
         <li></li>
         <li class="toc-group">
-          <a href="/guides">Introduction</a>
+          <%= link_to 'Introduction', '/guides/index.html' %>
         </li>
         <li class="toc-group">
-          <a href="/guides/getting_started/">Getting started</a>
+          <%= link_to 'Getting started', '/guides/getting_started/index.html' %>
           <ul>
-            <li><a href="/guides/getting_started/plain_ruby.html">Plain ruby</a></li>
-            <li><a href="/guides/getting_started/sinatra.html">Sinatra</a></li>
-            <li><a href="/guides/getting_started/hanami.html">Hanami</a></li>
-            <li><a href="/guides/getting_started/rails.html">Ruby on Rails</a></li>
+            <li><%= link_to 'Plain ruby', '/guides/getting_started/plain_ruby.html' %></li>
+            <li><%= link_to 'Sinatra', '/guides/getting_started/sinatra.html' %></li>
+            <li><%= link_to 'Hanami', '/guides/getting_started/hanami.html' %></li>
+            <li><%= link_to 'Ruby on Rails', '/guides/getting_started/rails.html' %></li>
           </ul>
         </li>
         <li class="toc-group">
-          <a href="/guides/serialization">Serialization</a>
+          <%= link_to 'Serialization', '/guides/serialization/index.html' %>
           <ul>
-            <li><a href="/guides/serialization/defining.html">Defining resources</a></li>
-            <li><a href="/guides/serialization/rendering.html">Rendering resources</a></li>
+            <li><%= link_to 'Defining resources', '/guides/serialization/defining.html' %></li>
+            <li><%= link_to 'Rendering resources', '/guides/serialization/rendering.html' %></li>
           </ul>
         </li>
         <li class="toc-group">
-          <a href="/guides/deserialization">Deserialization</a>
+          <%= link_to 'Deserialization', '/guides/deserialization/index.html' %>
           <ul>
-            <li><a href="/guides/deserialization/defining.html">Defining resources</a></li>
-            <li><a href="/guides/deserialization/deserializing.html">Deserializing resources</a></li>
+            <li><%= link_to 'Defining resources', '/guides/deserialization/defining.html' %></li>
+            <li><%= link_to 'Deserializing resources', '/guides/deserialization/deserializing.html' %></li>
           </ul>
         </li>
       </ul>
@@ -41,6 +41,5 @@
     </div>
 
     <%= partial 'footer' %>
-    <%= partial 'analytics' %>
   </body>
 </html>
